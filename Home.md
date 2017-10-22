@@ -1,2 +1,3 @@
-Welcome to the MyFirstTestRepo wiki!
-**izmena 2**
+Welcome to the MyFirstTestRepo wiki!  
+**izmena 2**  
+[strana link](strana2)
